@@ -1,0 +1,5 @@
+A06's v2 - proyecto para generar el APK en GitHub (Capacitor 6, Java 17).
+1) Sube TODO el contenido de esta carpeta a tu carpeta A06s-android del repositorio (reemplaza lo anterior).
+2) Usa el archivo WORKFLOW-RAIZ.yml como tu flujo en .github/workflows/ (raiz del repositorio).
+3) Actions > Generar APK > Run workflow. Descarga "app-musica-debug".
+4) Si ya tienes la version anterior instalada, desinstalala antes (cambia la firma de depuracion).
