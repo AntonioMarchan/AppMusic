@@ -3,7 +3,7 @@ name: Generar APK
 on:
   workflow_dispatch:
   push:
-    branches: [ "principal" ]
+    branches: [ "main" ]
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar código
+      - name: Descargar codigo
         uses: actions/checkout@v5
 
       - name: Configurar Node 20
