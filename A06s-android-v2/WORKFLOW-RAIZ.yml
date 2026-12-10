@@ -44,4 +44,4 @@ jobs:
         uses: actions/upload-artifact@v5
         with:
           name: app-musica-debug
-          path: A06s-android/android/app/build/outputs/apk/debug/app-debug.apk
+          path: A06s-android-v2/android/app/build/outputs/apk/debug/app-debug.apk
